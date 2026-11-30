@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GerenciadorTarefas.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06287a5fb94e3340e5ccc8f8783119a5304fa5d9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6e6178872ccfedba470a683bb8e6be57f791a9f4")]
 [assembly: System.Reflection.AssemblyProductAttribute("GerenciadorTarefas.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GerenciadorTarefas.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

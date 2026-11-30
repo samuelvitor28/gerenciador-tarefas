@@ -1,0 +1,4 @@
+
+.nuget_packages/
+bin/
+obj/
